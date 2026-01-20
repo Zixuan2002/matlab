@@ -1,0 +1,21 @@
+# =====================
+# MATLAB autosave & junk
+# =====================
+*.asv
+*.m~
+*.autosave
+
+# =====================
+# Data files (DO NOT upload)
+# =====================
+*.mat
+*.txt
+*.csv
+
+# =====================
+# OS / Cloud junk
+# =====================
+.DS_Store
+~$*
+Thumbs.db
+
